@@ -1,17 +1,19 @@
-# Project
+# Selected Projects
 
-Selected work by Werapat Thanomsri.
+Selected work by Werapat Thanomsri, an Applied Computer Science undergraduate at KMUTT.
 
-## Projects
+## Project overview
 
-| Project | Source | Demo |
+| Project | Summary | Source and demo |
 | --- | --- | --- |
-| MaleeACS Lab | [Project overview](./maleeacs-lab/) | [Vercel](https://maleeacs-lab.vercel.app/) |
-| Portfolio | [Source](./portfolio/) | [Vercel](https://my-portfolio-kmutt.vercel.app/) |
-| Hand Drawing | [Source](./hand-drawing/) | [Vercel project](https://vercel.com/saves-projects-8fdd97d0/hand-drawing-app) |
+| **MaleeACS Lab** | CVRP route-optimization platform built for AI Hackathon Route Optimization 2026. | [Public project overview](./maleeacs-lab/) · [Live demo](https://maleeacs-lab.vercel.app/) · Full source is kept in a private repository. |
+| **Portfolio** | Personal portfolio website built with Next.js and TypeScript. | [Source in this repository](./portfolio/) · [Live site](https://my-portfolio-kmutt.vercel.app/) |
+| **AI Hand-Controlled Drawing Battle** | Gesture-controlled drawing game with real-time 1v1 multiplayer using MediaPipe Hands and Firebase. | [Source in this repository](./hand-drawing/) · [Standalone repository](https://github.com/Werapats/hand-drawing-app) · Demo deployment is in progress. |
 
-Each source folder is a separate application. Follow its README for local setup.
+## Running the applications
+
+Portfolio and Hand Drawing are separate applications. Open the relevant folder and follow its README for local setup requirements.
 
 ## About
 
-Applied Computer Science undergraduate at KMUTT, interested in full-stack development and computer vision.
+Applied Computer Science undergraduate at KMUTT, interested in full-stack development, computer vision, and AI.
