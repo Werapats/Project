@@ -21,7 +21,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Demo and source
 
-The Vercel demo deployment is in progress.
+- [Live demo](https://hand-drawing-app-saves-projects-8fdd97d0.vercel.app/)
 
 - [Standalone source repository](https://github.com/Werapats/hand-drawing-app)
 - [GitHub profile](https://github.com/Werapats)
