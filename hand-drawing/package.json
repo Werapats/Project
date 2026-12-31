@@ -14,7 +14,7 @@
     "@mediapipe/hands": "^0.4.1675469240",
     "autoprefixer": "^10.4.21",
     "firebase": "^12.5.0",
-    "next": "^16.0.1",
+    "next": "^16.5.3",
     "postcss": "^8.5.6",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
@@ -26,8 +26,9 @@
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
-    "eslint-config-next": "16.0.1",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4.1.16",
     "typescript": "^5"
   }
 }
+
